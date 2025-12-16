@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CaptureOK - Block bad images before they enter your system. Instant image quality checks for document uploads.">
+    <title>CaptureOK - Image Quality Gate for Document Uploads</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Bulma CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Hero Section -->
+    <section class="hero is-fullheight hero-gradient">
+        <div class="hero-body">
+            <div class="container has-text-centered">
+                <div class="brand">✓ CaptureOK</div>
+                <h1 class="title is-1 is-spaced hero-title">Block bad images before they enter your system</h1>
+                <p class="subtitle is-4 hero-subtitle">Instant quality checks for document uploads. Stop unreadable images at the source.</p>
+                <div class="buttons is-centered">
+                    <a href="mailto:hello@captureok.ai" class="button is-white is-large is-rounded">Get Started</a>
+                    <a href="#api" class="button is-ghost is-large">View API →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section has-background-light">
+        <div class="container">
+            <h2 class="title is-2 has-text-centered">Why CaptureOK?</h2>
+            <div class="columns is-multiline is-variable is-6 mt-6">
+                <div class="column is-4">
+                    <div class="box feature-box">
+                        <div class="feature-emoji">⚡</div>
+                        <h3 class="title is-5">Instant Quality Checks</h3>
+                        <p>Real-time blur, glare, and readability detection in milliseconds.</p>
+                    </div>
+                </div>
+                <div class="column is-4">
+                    <div class="box feature-box">
+                        <div class="feature-emoji">🛡️</div>
+                        <h3 class="title is-5">Pre-Upload Validation</h3>
+                        <p>Catch bad images before they hit your storage or OCR pipeline.</p>
+                    </div>
+                </div>
+                <div class="column is-4">
+                    <div class="box feature-box">
+                        <div class="feature-emoji">📊</div>
+                        <h3 class="title is-5">OCR-Ready Scoring</h3>
+                        <p>Detailed quality scores for your thresholds.</p>
+                    </div>
+                </div>
+                <div class="column is-4">
+                    <div class="box feature-box">
+                        <div class="feature-emoji">🤳</div>
+                        <h3 class="title is-5">Selfie Verification</h3>
+                        <p>Face detection and liveness checks for biometric authentication.</p>
+                    </div>
+                </div>
+                <div class="column is-4">
+                    <div class="box feature-box">
+                        <div class="feature-emoji">👤</div>
+                        <h3 class="title is-5">Face Matching</h3>
+                        <p>Compare selfies with ID documents for KYC compliance.</p>
+                    </div>
+                </div>
+                <div class="column is-4">
+                    <div class="box feature-box">
+                        <div class="feature-emoji">✨</div>
+                        <h3 class="title is-5">Image Enhancement</h3>
+                        <p>Auto-detect and flag issues like low light, glare, or shadows.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Use Cases -->
+    <section class="section use-cases-section">
+        <div class="container">
+            <h2 class="title is-2 has-text-centered">Perfect for</h2>
+            <div class="columns is-multiline is-variable is-4 mt-5">
+                <div class="column is-4">
+                    <div class="box use-case-box">Passport & ID verification</div>
+                </div>
+                <div class="column is-4">
+                    <div class="box use-case-box">Invoice & document capture</div>
+                </div>
+                <div class="column is-4">
+                    <div class="box use-case-box">KYC & compliance pipelines</div>
+                </div>
+                <div class="column is-4">
+                    <div class="box use-case-box">Mobile camera capture</div>
+                </div>
+                <div class="column is-4">
+                    <div class="box use-case-box">Selfie & biometric verification</div>
+                </div>
+                <div class="column is-4">
+                    <div class="box use-case-box">Account opening & onboarding</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- API Section -->
+    <section id="api" class="section has-background-light">
+        <div class="container">
+            <h2 class="title is-2 has-text-centered">Developer-friendly API</h2>
+            <p class="subtitle is-5 has-text-centered">Clean JSON responses. No AI buzzwords.</p>
+            <div class="columns is-centered mt-6">
+                <div class="column is-8">
+                    <div class="code-preview">
+                        <div class="code-header has-background-dark has-text-grey-light">
+                            <span>Response</span>
+                        </div>
+                        <pre class="has-background-black-bis"><code class="has-text-success">{
+  "ok": false,
+  "issues": ["blur", "glare"],
+  "scores": {
+    "blur": 0.78,
+    "glare": 0.21,
+    "readability": 0.42
+  }
+}</code></pre>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Deployment Options -->
+    <section class="section">
+        <div class="container">
+            <h2 class="title is-2 has-text-centered">Deploy your way</h2>
+            <p class="subtitle is-5 has-text-centered">Choose the integration that fits your needs</p>
+            <div class="columns is-variable is-6 mt-6">
+                <div class="column is-4">
+                    <div class="box deployment-box">
+                        <div class="deployment-icon">🌐</div>
+                        <h3 class="title is-4">REST API</h3>
+                        <p class="mb-4">Cloud-hosted API endpoints. Pay per image or monthly subscription. Get started in minutes.</p>
+                        <div class="content">
+                            <ul>
+                                <li>Fast integration</li>
+                                <li>Auto-scaling</li>
+                                <li>$0.01-$0.05 per image</li>
+                                <li>$29-$199/month plans</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="column is-4">
+                    <div class="box deployment-box">
+                        <div class="deployment-icon">📦</div>
+                        <h3 class="title is-4">SDK</h3>
+                        <p class="mb-4">Native libraries for mobile & web. Process images on-device with real-time feedback.</p>
+                        <div class="content">
+                            <ul>
+                                <li>iOS & Android SDKs</li>
+                                <li>JavaScript/TypeScript</li>
+                                <li>On-device processing</li>
+                                <li>Camera guidance UI</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="column is-4">
+                    <div class="box deployment-box featured-box">
+                        <span class="tag is-primary is-light featured-tag">Popular</span>
+                        <div class="deployment-icon">🏢</div>
+                        <h3 class="title is-4">On-Premise</h3>
+                        <p class="mb-4">Self-hosted solution for complete control. Perfect for compliance-heavy industries.</p>
+                        <div class="content">
+                            <ul>
+                                <li>Full data control</li>
+                                <li>No external calls</li>
+                                <li>$50,000 one-time</li>
+                                <li>or $5,000/year subscription</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="hero is-medium cta-gradient">
+        <div class="hero-body">
+            <div class="container has-text-centered">
+                <h2 class="title is-2 has-text-white">Ready to stop bad uploads?</h2>
+                <p class="subtitle is-4 has-text-white-bis mb-5">Get started today. Simple pricing, no surprises.</p>
+                <a href="mailto:hello@captureok.ai" class="button is-white is-large is-rounded">Contact Sales</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="content has-text-centered">
+            <p class="has-text-grey">&copy; 2025 CaptureOK &nbsp;•&nbsp; <a href="mailto:hello@captureok.ai" class="has-text-grey">Contact</a></p>
+        </div>
+    </footer>
+    
+    <!-- Custom JS -->
+    <script src="js/main.js"></script>
+</body>
+</html>
+
